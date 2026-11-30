@@ -1,3 +1,4 @@
+// Pets Complain — a cat, a laptop, and one unfair accusation.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 // One line, one laugh: a cat's complaint about its human.
